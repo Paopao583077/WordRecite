@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "account": "admin",
+      "password": "e10adc3949ba59abbe56e057f20f883e",
+      "userId": "1001"
+    }
+  ],
+  "words": [
+    { "word": "apple", "phonetic": "/ˈæpl/", "meaning": "n. 苹果" },
+    { "word": "banana", "phonetic": "/bəˈnɑːnə/", "meaning": "n. 香蕉" },
+    { "word": "computer", "phonetic": "/kəmˈpjuːtə(r)/", "meaning": "n. 计算机" }
+  ]
+}

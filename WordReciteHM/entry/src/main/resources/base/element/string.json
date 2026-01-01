@@ -1,0 +1,116 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "单词助手"
+    },
+    {
+      "name": "app_name",
+      "value": "单词助手"
+    },
+    {
+      "name": "login",
+      "value": "登录"
+    },
+    {
+      "name": "register",
+      "value": "注册"
+    },
+    {
+      "name": "account",
+      "value": "账号"
+    },
+    {
+      "name": "password",
+      "value": "密码"
+    },
+    {
+      "name": "confirm_password",
+      "value": "确认密码"
+    },
+    {
+      "name": "skip",
+      "value": "跳过"
+    },
+    {
+      "name": "remember",
+      "value": "认识"
+    },
+    {
+      "name": "vague",
+      "value": "模糊"
+    },
+    {
+      "name": "unknown",
+      "value": "不认识"
+    },
+    {
+      "name": "hint",
+      "value": "提示"
+    },
+    {
+      "name": "i_dont_know",
+      "value": "我不会"
+    },
+    {
+      "name": "check_list",
+      "value": "查看详细列表"
+    },
+    {
+      "name": "stat_home",
+      "value": "统计"
+    },
+    {
+      "name": "profile",
+      "value": "我的"
+    },
+    {
+      "name": "change_pwd",
+      "value": "修改密码"
+    },
+    {
+      "name": "logout",
+      "value": "退出登录"
+    },
+    {
+      "name": "no_data",
+      "value": "暂无学习记录"
+    },
+    {
+      "name": "no_list_data",
+      "value": "暂无该类型单词记录"
+    },
+    {
+      "name": "internet_permission_reason",
+      "value": "应用需要网络权限来连接后端服务获取单词数据"
+    },
+    {
+      "name": "network_info_permission_reason",
+      "value": "应用需要获取网络状态信息"
+    },
+    {
+      "name": "tab_study",
+      "value": "学习"
+    },
+    {
+      "name": "tab_spell",
+      "value": "默写"
+    },
+    {
+      "name": "tab_stats",
+      "value": "统计"
+    },
+    {
+      "name": "tab_profile",
+      "value": "我的"
+    }
+  ]
+}

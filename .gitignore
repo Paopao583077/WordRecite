@@ -1,1 +1,54 @@
-/CLAUDE.md
+# CLAUDE.md - 这个文件应该保留在版本控制中
+
+# ===== Java 后端 (WordReciteBackend) =====
+# Maven
+**/target/
+**/dependency-reduced-pom.xml
+
+# IDE
+**/.idea/
+**/*.iml
+**/.classpath
+**/.project
+**/.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+**/*.log
+**/logs/
+
+# ===== HarmonyOS 前端 (WordReciteHM) =====
+# Dependencies
+**/node_modules/
+**/oh_modules/
+
+# Build outputs
+**/build/
+**/.hvigor/
+**/.cxx/
+**/.appanalyzer/
+
+# IDE
+**/local.properties
+**/.clangd
+**/.clang-format
+**/.clang-tidy
+
+# Test
+**/.test/
+
+# ===== 临时文件 =====
+**/tmp/
+**/temp/
+*.tmp
+*.temp
+
+# ===== 安全相关 =====
+**/.env
+**/*.key
+**/*.pem
+**/secrets.yml
